@@ -1,13 +1,11 @@
 stages:
-  - build
+  - test
 
-build-image:
-  stage: build
-  script:
-    - echo "CI works"
-
-  rules:
-    - if: '$CI_COMMIT_BRANCH == "main"'
-
+test-runner:
+  stage: test
   tags:
     - docker
+  script:
+    - echo "Runner works"
+    - whoami
+    - hostname
