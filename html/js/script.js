@@ -1,9 +1,15 @@
 const textElement = document.querySelector("#text");
 const cursorElement = document.querySelector(".cursor");
+const headerTextElement = document.querySelector("#header-text");
+const headerLogoElement = document.querySelector("#header-logo");
 
 document.body.style.backgroundColor = config.backgroundColor;
 document.body.style.color = config.textColor;
+
 cursorElement.style.backgroundColor = config.textColor;
+
+headerTextElement.textContent = config.headerText;
+headerLogoElement.src = config.logoPath;
 
 let phraseIndex = 0;
 let letterIndex = 0;
