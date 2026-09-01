@@ -1,6 +1,6 @@
 const config = {
   // Header
-  headerText: "Нетология | FOPSJ-45",
+  headerText: "Новоселов Виктор | FOPSJ-45",
   logoPath: "img/netology-logo.webp",
 
   // Typewriter text
